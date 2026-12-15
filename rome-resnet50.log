@@ -1,0 +1,15 @@
+[{"stream_name":"stderr","time":3.987821799,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3.9879339,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4.320465247,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4.320605377,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5.6402938559999996,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6.899822567,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":6.900157187,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6.901882367,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6.902538187,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6.902945687,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6.903653827,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6.904282817,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6.9050534070000005,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6.905631047,"data":"[NbConvertApp] Writing 368776 bytes to __results__.html\n"}
+]
